@@ -8,6 +8,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.0.29] - 2026-12-06
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-06). Refresh published Plasius package baselines after upstream releases.
 
 - **Added**
@@ -378,7 +392,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/error/compare/v1.0.28...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/error/compare/v1.0.29...HEAD
 [1.0.17]: https://github.com/Plasius-LTD/error/compare/v1.0.15...v1.0.17
 
 ## [1.0.0] - 2026-02-11
@@ -415,3 +429,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [1.0.26]: https://github.com/Plasius-LTD/error/releases/tag/v1.0.26
 [1.0.27]: https://github.com/Plasius-LTD/error/releases/tag/v1.0.27
 [1.0.28]: https://github.com/Plasius-LTD/error/releases/tag/v1.0.28
+[1.0.29]: https://github.com/Plasius-LTD/error/releases/tag/v1.0.29
