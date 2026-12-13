@@ -33,7 +33,7 @@
     "react": "^19"
   },
   "dependencies": {
-    "@plasius/translations": "^1.0.31"
+    "@plasius/translations": "^1.0.32"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
